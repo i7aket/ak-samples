@@ -1,0 +1,435 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AK Kassen- & Sicherheitssysteme — 10 Blue & White Style Directions</title>
+  <style>
+    :root{
+      --bg:#f4f8fc;
+      --ink:#0d1b2a;
+      --muted:#5a6b7a;
+      --line:#dce7f2;
+      --white:#fff;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      background:linear-gradient(180deg,#f7fbff 0%,#eef5fb 100%);
+      color:var(--ink);
+      font-family:Inter,Segoe UI,Roboto,Arial,sans-serif;
+      line-height:1.35;
+    }
+    .wrap{max-width:1320px;margin:0 auto;padding:34px 22px 70px}
+    header.intro{
+      background:#ffffff;
+      border:1px solid var(--line);
+      border-radius:28px;
+      padding:32px;
+      box-shadow:0 18px 60px rgba(24,62,102,.08);
+      margin-bottom:24px;
+    }
+    .eyebrow{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:#2f6fb3;font-weight:800}
+    h1{font-size:clamp(30px,4vw,56px);line-height:1.02;margin:10px 0 12px}
+    .lead{font-size:19px;color:var(--muted);max-width:920px;margin:0}
+    .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+    @media (max-width:900px){.grid{grid-template-columns:1fr}.wrap{padding:18px 12px 42px}}
+    .direction{
+      background:#fff;
+      border:1px solid var(--line);
+      border-radius:28px;
+      overflow:hidden;
+      box-shadow:0 18px 55px rgba(17,53,92,.09);
+    }
+    .direction-head{
+      display:flex;
+      justify-content:space-between;
+      gap:12px;
+      align-items:flex-start;
+      padding:22px 24px 12px;
+      border-bottom:1px solid rgba(218,231,242,.75);
+    }
+    .num{
+      width:38px;height:38px;border-radius:14px;display:grid;place-items:center;
+      color:#fff;font-weight:900;flex:0 0 auto;
+      box-shadow:0 10px 24px rgba(0,49,100,.18);
+    }
+    .direction-title h2{font-size:22px;margin:0 0 5px}
+    .direction-title p{margin:0;color:var(--muted);font-size:14px}
+    .palette{display:flex;gap:6px;padding-top:2px}
+    .swatch{width:26px;height:26px;border-radius:9px;border:1px solid rgba(0,0,0,.08)}
+    .mock{
+      margin:18px;
+      border-radius:24px;
+      overflow:hidden;
+      min-height:360px;
+      border:1px solid rgba(0,0,0,.08);
+      position:relative;
+    }
+    .nav{
+      display:flex;justify-content:space-between;align-items:center;
+      padding:16px 18px;font-size:12px;font-weight:800;
+    }
+    .logo{
+      display:flex;gap:10px;align-items:center;font-size:14px;letter-spacing:.01em
+    }
+    .mark{
+      width:34px;height:34px;border-radius:10px;display:grid;place-items:center;
+      color:white;font-weight:900;
+    }
+    .navlinks{display:flex;gap:16px;opacity:.76}
+    .hero{padding:22px 24px 26px;display:grid;grid-template-columns:1.08fr .92fr;gap:18px;align-items:center}
+    .hero h3{font-size:29px;line-height:1.04;margin:6px 0 10px;letter-spacing:-.03em}
+    .hero p{font-size:14px;margin:0 0 16px;opacity:.82}
+    .cta{display:inline-block;padding:12px 16px;border-radius:13px;font-weight:900;font-size:13px;text-decoration:none}
+    .ghost{display:inline-block;margin-left:8px;font-size:13px;font-weight:900;opacity:.8}
+    .visual{
+      min-height:165px;border-radius:24px;position:relative;overflow:hidden;
+    }
+    .screen{
+      position:absolute;border-radius:14px;background:#fff;box-shadow:0 18px 35px rgba(0,0,0,.14);
+    }
+    .service-row{
+      display:grid;grid-template-columns:repeat(3,1fr);gap:10px;padding:0 24px 24px;
+    }
+    .service{
+      border-radius:17px;padding:14px;font-size:12px;font-weight:800;min-height:72px;
+      display:flex;flex-direction:column;justify-content:space-between;
+    }
+    .icon{font-size:22px;line-height:1}
+    .notes{padding:0 22px 22px;display:grid;grid-template-columns:1fr 1fr;gap:12px}
+    .note{background:#f7fbff;border:1px solid var(--line);border-radius:16px;padding:12px;font-size:13px;color:#3c4d5c}
+    .note b{display:block;color:#0d1b2a;margin-bottom:3px}
+    @media (max-width:620px){
+      .hero{grid-template-columns:1fr}.notes{grid-template-columns:1fr}.service-row{grid-template-columns:1fr}
+      .navlinks{display:none}.mock{min-height:auto}
+    }
+
+    /* Variant 1 */
+    .v1 .num,.v1 .mark{background:#0b4f9f}.v1 .mock{background:#f8fbff}.v1 .nav{background:#fff;color:#0b376d}.v1 .hero{background:linear-gradient(135deg,#ffffff 0%,#e8f3ff 100%)}
+    .v1 .cta{background:#0b4f9f;color:white}.v1 .visual{background:linear-gradient(145deg,#0b4f9f,#66a9ec)}
+    .v1 .screen.a{width:120px;height:105px;left:30px;top:34px}.v1 .screen.b{width:92px;height:66px;right:24px;bottom:25px;background:#d7ecff}
+    .v1 .service{background:#eef6ff;color:#113e72}
+
+    /* Variant 2 */
+    .v2 .num,.v2 .mark{background:#003b73}.v2 .mock{background:#06192e;color:#fff}.v2 .nav{background:#06192e;color:#fff;border-bottom:1px solid rgba(255,255,255,.12)}
+    .v2 .hero{background:radial-gradient(circle at 80% 20%,#1a74d2 0%,#06192e 45%,#041120 100%);color:#fff}
+    .v2 .cta{background:#46b8ff;color:#031525}.v2 .visual{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14)}
+    .v2 .screen.a{width:132px;height:92px;left:22px;top:36px;background:#0f2846}.v2 .screen.b{width:74px;height:112px;right:28px;top:24px;background:#4dc3ff}
+    .v2 .service{background:rgba(255,255,255,.09);color:#fff;border:1px solid rgba(255,255,255,.12)}
+
+    /* Variant 3 */
+    .v3 .num,.v3 .mark{background:#1565c0}.v3 .mock{background:#fff}.v3 .nav{background:#1565c0;color:#fff}
+    .v3 .hero{background:#ffffff}.v3 .hero h3{color:#0d305e}.v3 .cta{background:#1565c0;color:#fff}
+    .v3 .visual{background:linear-gradient(135deg,#eaf4ff,#ffffff);border:1px solid #d8eaff}
+    .v3 .visual:before{content:"Berlin";position:absolute;right:18px;top:20px;font-size:42px;font-weight:900;color:rgba(21,101,192,.12)}
+    .v3 .screen.a{width:110px;height:110px;left:35px;top:42px;background:#1565c0}.v3 .screen.b{width:88px;height:72px;right:31px;bottom:25px;background:#fff}
+    .v3 .service{background:#f2f8ff;color:#143d66;border:1px solid #dceeff}
+
+    /* Variant 4 */
+    .v4 .num,.v4 .mark{background:#092947}.v4 .mock{background:#f6f9fc}.v4 .nav{background:#092947;color:#fff}
+    .v4 .hero{background:linear-gradient(135deg,#092947,#0f5ea6);color:#fff}.v4 .cta{background:#fff;color:#092947}
+    .v4 .visual{background:#071f37;border:1px solid rgba(255,255,255,.22)}
+    .v4 .visual:after{content:"● ● ●";position:absolute;left:26px;top:24px;color:#86c5ff;letter-spacing:8px}
+    .v4 .screen.a{width:128px;height:92px;left:35px;bottom:30px;background:#102f4d}.v4 .screen.b{width:76px;height:76px;right:38px;top:45px;border-radius:50%;background:#84c7ff}
+    .v4 .service{background:#edf5fb;color:#0b314f}
+
+    /* Variant 5 */
+    .v5 .num,.v5 .mark{background:#0067b8}.v5 .mock{background:#ffffff}.v5 .nav{background:#fff;color:#00477d}
+    .v5 .hero{background:linear-gradient(135deg,#f8fcff,#dff1ff)}.v5 .cta{background:#0067b8;color:#fff}
+    .v5 .visual{background:linear-gradient(160deg,#ffffff 0%,#e3f4ff 60%,#b5dcff 100%)}
+    .v5 .visual:before{content:"€";position:absolute;right:34px;top:25px;font-size:76px;font-weight:900;color:rgba(0,103,184,.16)}
+    .v5 .screen.a{width:135px;height:100px;left:22px;top:42px;background:#fff}.v5 .screen.b{width:58px;height:92px;right:50px;bottom:32px;background:#0067b8}
+    .v5 .service{background:#eef8ff;color:#164267;border:1px solid #d7efff}
+
+    /* Variant 6 */
+    .v6 .num,.v6 .mark{background:#1f4e79}.v6 .mock{background:#fff}.v6 .nav{background:#fff;color:#1f4e79}
+    .v6 .hero{background:#fff;border-top:1px solid #eef3f8}.v6 .hero h3{font-size:31px;color:#12304a}.v6 .cta{background:#1f4e79;color:#fff}
+    .v6 .visual{background:#f4f8fb;border:1px solid #d9e5ef}
+    .v6 .screen.a{width:150px;height:104px;left:28px;top:33px;background:#fff}.v6 .screen.b{width:88px;height:88px;right:30px;bottom:28px;background:#dbeaf5}
+    .v6 .service{background:#fff;color:#1f4e79;border:1px solid #e3edf5}
+
+    /* Variant 7 */
+    .v7 .num,.v7 .mark{background:#004b8d}.v7 .mock{background:#edf5ff}.v7 .nav{background:#004b8d;color:#fff}
+    .v7 .hero{background:linear-gradient(180deg,#f7fbff,#edf5ff)}.v7 .cta{background:#004b8d;color:#fff}
+    .v7 .visual{background:#d9ebff}
+    .v7 .visual:before{content:"";position:absolute;inset:22px;border-radius:18px;background:repeating-linear-gradient(90deg,#fff 0 32px,#e9f4ff 32px 64px)}
+    .v7 .screen.a{width:122px;height:92px;left:42px;top:50px;background:#004b8d}.v7 .screen.b{width:76px;height:108px;right:34px;top:32px;background:#fff}
+    .v7 .service{background:#fff;color:#063f72}
+
+    /* Variant 8 */
+    .v8 .num,.v8 .mark{background:#0a62b0}.v8 .mock{background:#f6fbff}.v8 .nav{background:#f6fbff;color:#0a3b68}
+    .v8 .hero{background:#ffffff}.v8 .hero h3{color:#063b68}.v8 .cta{background:#0a62b0;color:#fff}
+    .v8 .visual{background:linear-gradient(135deg,#0a62b0,#0fb3ff)}
+    .v8 .visual:after{content:"24h";position:absolute;right:24px;top:22px;font-size:48px;font-weight:900;color:rgba(255,255,255,.38)}
+    .v8 .screen.a{width:112px;height:112px;left:28px;bottom:26px;background:#fff}.v8 .screen.b{width:100px;height:68px;right:25px;bottom:34px;background:#083a67}
+    .v8 .service{background:#eaf6ff;color:#0a3b68}
+
+    /* Variant 9 */
+    .v9 .num,.v9 .mark{background:#2474cc}.v9 .mock{background:#fff}.v9 .nav{background:#eef7ff;color:#174e88}
+    .v9 .hero{background:linear-gradient(135deg,#eef7ff,#ffffff)}.v9 .cta{background:#2474cc;color:#fff}
+    .v9 .visual{background:#ffffff;border:1px solid #dbeeff}
+    .v9 .visual:before{content:"";position:absolute;left:26px;top:28px;width:150px;height:88px;border-radius:18px;background:linear-gradient(135deg,#eaf5ff,#b7dcff)}
+    .v9 .visual:after{content:"☁";position:absolute;right:36px;top:37px;font-size:70px;color:#2474cc;opacity:.22}
+    .v9 .screen.a{width:118px;height:82px;left:46px;bottom:25px;background:#2474cc}.v9 .screen.b{width:86px;height:52px;right:26px;bottom:36px;background:#eef7ff}
+    .v9 .service{background:#f5fbff;color:#194c7d;border:1px solid #dcefff}
+
+    /* Variant 10 */
+    .v10 .num,.v10 .mark{background:#0057a8}.v10 .mock{background:#0057a8;color:#fff}.v10 .nav{background:#0057a8;color:#fff;border-bottom:1px solid rgba(255,255,255,.16)}
+    .v10 .hero{background:linear-gradient(135deg,#0057a8,#003b73);color:#fff}.v10 .cta{background:#fff;color:#0057a8}
+    .v10 .visual{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.18)}
+    .v10 .visual:before{content:"START";position:absolute;left:22px;top:24px;font-size:34px;font-weight:950;color:rgba(255,255,255,.2)}
+    .v10 .screen.a{width:128px;height:96px;left:35px;bottom:30px;background:#fff}.v10 .screen.b{width:78px;height:78px;right:32px;top:42px;background:#78c7ff}
+    .v10 .service{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.15)}
+
+    .footer{
+      margin-top:26px;
+      background:#fff;border:1px solid var(--line);border-radius:24px;padding:22px 26px;
+      color:#546575;font-size:14px;
+    }
+    @media print{
+      body{background:white}.wrap{max-width:none}.grid{grid-template-columns:1fr}.direction{break-inside:avoid;page-break-inside:avoid;margin-bottom:16px;box-shadow:none}
+      header.intro,.footer{box-shadow:none}
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="intro">
+      <div class="eyebrow">AK Kassen- & Sicherheitssysteme UG</div>
+      <h1>10 Blue & White Website Style Directions</h1>
+      <p class="lead">These are not final designs, but quick visual directions showing different moods: from a classic German B2B website to a more modern technology-focused landing page. Each direction can be adapted for Wix, WordPress, or a custom HTML build.</p>
+    </header>
+
+    <main class="grid">
+
+      <section class="direction v1">
+        <div class="direction-head">
+          <div style="display:flex;gap:14px">
+            <div class="num">01</div>
+            <div class="direction-title">
+              <h2>Classic Trust</h2>
+              <p>The safest option: clean, corporate, and easy to understand for small German businesses.</p>
+            </div>
+          </div>
+          <div class="palette"><span class="swatch" style="background:#0b4f9f"></span><span class="swatch" style="background:#e8f3ff"></span><span class="swatch" style="background:#ffffff"></span><span class="swatch" style="background:#113e72"></span></div>
+        </div>
+        <div class="mock">
+          <div class="nav"><div class="logo"><span class="mark">AK</span> POS & Security</div><div class="navlinks"><span>Services</span><span>Support</span><span>Contact</span></div></div>
+          <div class="hero">
+            <div><small>POS systems from Berlin</small><h3>Modern POS systems & security technology.</h3><p>Consulting, installation, training, and support for restaurants and retail businesses.</p><a class="cta">Request consultation</a><span class="ghost">+49 171 839 59 58</span></div>
+            <div class="visual"><span class="screen a"></span><span class="screen b"></span></div>
+          </div>
+          <div class="service-row"><div class="service"><span class="icon">▣</span>POS systems</div><div class="service"><span class="icon">◉</span>Payment terminals</div><div class="service"><span class="icon">◍</span>Video surveillance</div></div>
+        </div>
+        <div class="notes"><div class="note"><b>When to show it</b>When the client wants “like the old site, but cleaner”.</div><div class="note"><b>Character</b>Reliable, local, structured, and professional.</div></div>
+      </section>
+
+      <section class="direction v2">
+        <div class="direction-head">
+          <div style="display:flex;gap:14px">
+            <div class="num">02</div>
+            <div class="direction-title">
+              <h2>Dark Tech Blue</h2>
+              <p>A more modern, technology-oriented look: suitable for POS, payment, and security systems.</p>
+            </div>
+          </div>
+          <div class="palette"><span class="swatch" style="background:#06192e"></span><span class="swatch" style="background:#003b73"></span><span class="swatch" style="background:#46b8ff"></span><span class="swatch" style="background:#ffffff"></span></div>
+        </div>
+        <div class="mock">
+          <div class="nav"><div class="logo"><span class="mark">AK</span> AK Systems</div><div class="navlinks"><span>POS</span><span>Security</span><span>Support</span></div></div>
+          <div class="hero">
+            <div><small>POS • Payment • Security</small><h3>Technology that simply works in your business.</h3><p>Touchscreen POS, TSE compliance, card payments, video surveillance, and IT service from one provider.</p><a class="cta">Free initial consultation</a><span class="ghost">Contact</span></div>
+            <div class="visual"><span class="screen a"></span><span class="screen b"></span></div>
+          </div>
+          <div class="service-row"><div class="service"><span class="icon">⌁</span>TSE & POS</div><div class="service"><span class="icon">▰</span>Payment</div><div class="service"><span class="icon">◎</span>Security</div></div>
+        </div>
+        <div class="notes"><div class="note"><b>When to show it</b>When the client wants to look more modern than competitors.</div><div class="note"><b>Risk</b>May feel too “IT-focused” if the client prefers an older offline-business style.</div></div>
+      </section>
+
+      <section class="direction v3">
+        <div class="direction-head">
+          <div style="display:flex;gap:14px">
+            <div class="num">03</div>
+            <div class="direction-title">
+              <h2>Berlin Local Service</h2>
+              <p>Focuses on local presence, quick on-site service, and support in Berlin.</p>
+            </div>
+          </div>
+          <div class="palette"><span class="swatch" style="background:#1565c0"></span><span class="swatch" style="background:#ffffff"></span><span class="swatch" style="background:#f2f8ff"></span><span class="swatch" style="background:#0d305e"></span></div>
+        </div>
+        <div class="mock">
+          <div class="nav"><div class="logo"><span class="mark">AK</span> Berlin POS Service</div><div class="navlinks"><span>Berlin</span><span>Services</span><span>Location</span></div></div>
+          <div class="hero">
+            <div><small>On site in Berlin-Schöneberg</small><h3>POS service for restaurants & retail in Berlin.</h3><p>Personal consulting, fast installation, and direct support without call-center detours.</p><a class="cta">Book an appointment</a><span class="ghost">Kolonnenstraße 57–58</span></div>
+            <div class="visual"><span class="screen a"></span><span class="screen b"></span></div>
+          </div>
+          <div class="service-row"><div class="service"><span class="icon">⌂</span>On-site service</div><div class="service"><span class="icon">☑</span>Training</div><div class="service"><span class="icon">☎</span>Support</div></div>
+        </div>
+        <div class="notes"><div class="note"><b>When to show it</b>When the main strength is personal contact and Berlin-based service.</div><div class="note"><b>Character</b>Friendly, local, and “right around the corner”.</div></div>
+      </section>
+
+      <section class="direction v4">
+        <div class="direction-head">
+          <div style="display:flex;gap:14px">
+            <div class="num">04</div>
+            <div class="direction-title">
+              <h2>Security Premium</h2>
+              <p>More emphasis on security: cameras, alarm systems, and business protection.</p>
+            </div>
+          </div>
+          <div class="palette"><span class="swatch" style="background:#092947"></span><span class="swatch" style="background:#0f5ea6"></span><span class="swatch" style="background:#84c7ff"></span><span class="swatch" style="background:#edf5fb"></span></div>
+        </div>
+        <div class="mock">
+          <div class="nav"><div class="logo"><span class="mark">AK</span> Security & POS</div><div class="navlinks"><span>Alarm</span><span>Video</span><span>POS</span></div></div>
+          <div class="hero">
+            <div><small>For shops, restaurants & offices</small><h3>Security technology and POS systems from one provider.</h3><p>Video surveillance, alarm systems, card payments, and POS technology combined in one solution.</p><a class="cta">Request security check</a><span class="ghost">Learn more</span></div>
+            <div class="visual"><span class="screen a"></span><span class="screen b"></span></div>
+          </div>
+          <div class="service-row"><div class="service"><span class="icon">◉</span>Cameras</div><div class="service"><span class="icon">▲</span>Alarm systems</div><div class="service"><span class="icon">▣</span>POS systems</div></div>
+        </div>
+        <div class="notes"><div class="note"><b>When to show it</b>When the client wants to sell not only POS systems, but also security solutions.</div><div class="note"><b>Character</b>Serious, premium, and reliable.</div></div>
+      </section>
+
+      <section class="direction v5">
+        <div class="direction-head">
+          <div style="display:flex;gap:14px">
+            <div class="num">05</div>
+            <div class="direction-title">
+              <h2>Gastro Friendly</h2>
+              <p>A lighter style for restaurants, cafés, kebab shops, bars, and delivery businesses.</p>
+            </div>
+          </div>
+          <div class="palette"><span class="swatch" style="background:#0067b8"></span><span class="swatch" style="background:#b5dcff"></span><span class="swatch" style="background:#ffffff"></span><span class="swatch" style="background:#164267"></span></div>
+        </div>
+        <div class="mock">
+          <div class="nav"><div class="logo"><span class="mark">AK</span> Gastro POS</div><div class="navlinks"><span>Gastro</span><span>Payment</span><span>Service</span></div></div>
+          <div class="hero">
+            <div><small>POS solutions for gastronomy</small><h3>Faster checkout. Easier accounting.</h3><p>Touchscreen POS, ordering systems, card payments, and accessories for daily restaurant operations.</p><a class="cta">View gastro solution</a><span class="ghost">Request demo</span></div>
+            <div class="visual"><span class="screen a"></span><span class="screen b"></span></div>
+          </div>
+          <div class="service-row"><div class="service"><span class="icon">☕</span>Cafés</div><div class="service"><span class="icon">🍽</span>Restaurants</div><div class="service"><span class="icon">↗</span>Delivery</div></div>
+        </div>
+        <div class="notes"><div class="note"><b>When to show it</b>When the main audience is gastronomy.</div><div class="note"><b>Character</b>Simpler, warmer, and more sales-oriented.</div></div>
+      </section>
+
+      <section class="direction v6">
+        <div class="direction-head">
+          <div style="display:flex;gap:14px">
+            <div class="num">06</div>
+            <div class="direction-title">
+              <h2>Minimal Corporate</h2>
+              <p>A very clean German business website: lots of white space, minimal decoration, maximum trust.</p>
+            </div>
+          </div>
+          <div class="palette"><span class="swatch" style="background:#1f4e79"></span><span class="swatch" style="background:#f4f8fb"></span><span class="swatch" style="background:#ffffff"></span><span class="swatch" style="background:#12304a"></span></div>
+        </div>
+        <div class="mock">
+          <div class="nav"><div class="logo"><span class="mark">AK</span> AK POS & Security Systems</div><div class="navlinks"><span>Company</span><span>Services</span><span>Contact</span></div></div>
+          <div class="hero">
+            <div><small>Consulting. Installation. Support.</small><h3>POS technology for businesses that need clear solutions.</h3><p>Structured consulting and reliable implementation for retail, gastronomy, and service businesses.</p><a class="cta">Get in touch</a><span class="ghost">Services</span></div>
+            <div class="visual"><span class="screen a"></span><span class="screen b"></span></div>
+          </div>
+          <div class="service-row"><div class="service"><span class="icon">01</span>Analysis</div><div class="service"><span class="icon">02</span>Installation</div><div class="service"><span class="icon">03</span>Support</div></div>
+        </div>
+        <div class="notes"><div class="note"><b>When to show it</b>When the client does not like “too much design”.</div><div class="note"><b>Character</b>Restrained, clean, and professional.</div></div>
+      </section>
+
+      <section class="direction v7">
+        <div class="direction-head">
+          <div style="display:flex;gap:14px">
+            <div class="num">07</div>
+            <div class="direction-title">
+              <h2>Hardware Showroom</h2>
+              <p>A shop/showroom style: focused on equipment, POS systems, terminals, and accessories.</p>
+            </div>
+          </div>
+          <div class="palette"><span class="swatch" style="background:#004b8d"></span><span class="swatch" style="background:#edf5ff"></span><span class="swatch" style="background:#ffffff"></span><span class="swatch" style="background:#063f72"></span></div>
+        </div>
+        <div class="mock">
+          <div class="nav"><div class="logo"><span class="mark">AK</span> POS Shop & Service</div><div class="navlinks"><span>Products</span><span>Accessories</span><span>Service</span></div></div>
+          <div class="hero">
+            <div><small>POS systems, terminals & accessories</small><h3>The right hardware for your business.</h3><p>Touchscreen POS, printers, scanners, card terminals, receipt rolls, and mounts including setup.</p><a class="cta">Explore products</a><span class="ghost">Consulting</span></div>
+            <div class="visual"><span class="screen a"></span><span class="screen b"></span></div>
+          </div>
+          <div class="service-row"><div class="service"><span class="icon">▤</span>Touchscreen POS</div><div class="service"><span class="icon">▥</span>Printers</div><div class="service"><span class="icon">▧</span>Scanners</div></div>
+        </div>
+        <div class="notes"><div class="note"><b>When to show it</b>When the website will include an equipment catalog.</div><div class="note"><b>Character</b>Practical, product-focused, and easy to understand.</div></div>
+      </section>
+
+      <section class="direction v8">
+        <div class="direction-head">
+          <div style="display:flex;gap:14px">
+            <div class="num">08</div>
+            <div class="direction-title">
+              <h2>Service First</h2>
+              <p>A website built around fast contact: phone calls, repairs, setup, and support.</p>
+            </div>
+          </div>
+          <div class="palette"><span class="swatch" style="background:#0a62b0"></span><span class="swatch" style="background:#0fb3ff"></span><span class="swatch" style="background:#ffffff"></span><span class="swatch" style="background:#083a67"></span></div>
+        </div>
+        <div class="mock">
+          <div class="nav"><div class="logo"><span class="mark">AK</span> Fast POS Support</div><div class="navlinks"><span>Emergency</span><span>Maintenance</span><span>Contact</span></div></div>
+          <div class="hero">
+            <div><small>Fast service for your POS system</small><h3>When the register stops, fast help matters.</h3><p>Setup, maintenance, troubleshooting, and support for POS systems and payment terminals.</p><a class="cta">Call now</a><span class="ghost">+49 171 839 59 58</span></div>
+            <div class="visual"><span class="screen a"></span><span class="screen b"></span></div>
+          </div>
+          <div class="service-row"><div class="service"><span class="icon">⚡</span>Fast service</div><div class="service"><span class="icon">⌕</span>Troubleshooting</div><div class="service"><span class="icon">↻</span>Maintenance</div></div>
+        </div>
+        <div class="notes"><div class="note"><b>When to show it</b>When the main goal is leads and phone calls.</div><div class="note"><b>Character</b>Fast, direct, and conversion-focused.</div></div>
+      </section>
+
+      <section class="direction v9">
+        <div class="direction-head">
+          <div style="display:flex;gap:14px">
+            <div class="num">09</div>
+            <div class="direction-title">
+              <h2>Cloud POS Light</h2>
+              <p>A bright SaaS-style look: suitable for cloud POS, payments, and integrations.</p>
+            </div>
+          </div>
+          <div class="palette"><span class="swatch" style="background:#2474cc"></span><span class="swatch" style="background:#eef7ff"></span><span class="swatch" style="background:#ffffff"></span><span class="swatch" style="background:#194c7d"></span></div>
+        </div>
+        <div class="mock">
+          <div class="nav"><div class="logo"><span class="mark">AK</span> Digital POS</div><div class="navlinks"><span>Cloud</span><span>Payment</span><span>Integration</span></div></div>
+          <div class="hero">
+            <div><small>Digital POS systems</small><h3>Checkout, management, and payments — digitally connected.</h3><p>Modern POS solutions with card payments, reporting, setup, and personal support.</p><a class="cta">Plan solution</a><span class="ghost">Demo</span></div>
+            <div class="visual"><span class="screen a"></span><span class="screen b"></span></div>
+          </div>
+          <div class="service-row"><div class="service"><span class="icon">☁</span>Cloud POS</div><div class="service"><span class="icon">↔</span>Integration</div><div class="service"><span class="icon">▦</span>Reporting</div></div>
+        </div>
+        <div class="notes"><div class="note"><b>When to show it</b>When the client sells modern POS solutions, not just hardware.</div><div class="note"><b>Character</b>Light, digital, and polished.</div></div>
+      </section>
+
+      <section class="direction v10">
+        <div class="direction-head">
+          <div style="display:flex;gap:14px">
+            <div class="num">10</div>
+            <div class="direction-title">
+              <h2>Bold Landing</h2>
+              <p>The most advertising-oriented option: a large hero section, strong CTA, and quick service explanation.</p>
+            </div>
+          </div>
+          <div class="palette"><span class="swatch" style="background:#0057a8"></span><span class="swatch" style="background:#003b73"></span><span class="swatch" style="background:#78c7ff"></span><span class="swatch" style="background:#ffffff"></span></div>
+        </div>
+        <div class="mock">
+          <div class="nav"><div class="logo"><span class="mark">AK</span> POS Solution Berlin</div><div class="navlinks"><span>Pricing</span><span>Demo</span><span>Call</span></div></div>
+          <div class="hero">
+            <div><small>Need a POS system? We handle it.</small><h3>New POS, terminal & setup — ready to use fast.</h3><p>For gastronomy, retail, and service businesses. Consulting, delivery, installation, and training.</p><a class="cta">Request quote</a><span class="ghost">Reply within 24h</span></div>
+            <div class="visual"><span class="screen a"></span><span class="screen b"></span></div>
+          </div>
+          <div class="service-row"><div class="service"><span class="icon">1</span>Consulting</div><div class="service"><span class="icon">2</span>Delivery</div><div class="service"><span class="icon">3</span>Setup</div></div>
+        </div>
+        <div class="notes"><div class="note"><b>When to show it</b>When the client needs a lead-generating landing page, not just a business-card website.</div><div class="note"><b>Character</b>Strong, sales-focused, and noticeable.</div></div>
+      </section>
+
+    </main>
+
+    <div class="footer">
+      <b>Practical recommendation:</b> for “like the old Wix site, but fresher”, I would first show options 01, 03, and 06. 
+      If the client wants a more modern look, show 02 or 09. If leads and phone calls matter most, show 08 or 10.
+    </div>
+  </div>
+</body>
+</html>
